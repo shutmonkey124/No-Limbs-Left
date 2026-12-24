@@ -1,0 +1,31 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "fr.nolimbsleft.mixin",
+  "compatibilityLevel": "JAVA_${java}",
+  "client": [
+    "client.mc1.EntityRenderDispatcherMixin",
+    "client.mc1.EntityRendererMixin",
+    "client.mc1.LevelRendererMixin",
+    "client.mc1.LivingEntityRendererMixin",
+    "client.mc1.body.AbstractClientPlayerMixin",
+    "client.mc1.body.ItemInHandRendererAccessor",
+    "client.mc1.body.ItemInHandRendererMixin",
+    "client.mc1.camera.CameraMixin",
+    "client.mc1.dev.CameraMixin",
+    "client.mc1.gore.AgeableListModelAccessor",
+    "client.mc1.mob.CreeperRendererMixin",
+    "client.mc1.mob.EnergySwirlLayerMixin",
+    "client.mc1.mob.HierarchicalModelMixin",
+    "client.mc1.mob.HumanoidModelMixin",
+    "client.mc1.mob.IronGolemRendererMixin",
+    "client.mc1.mob.RenderLayerMixin",
+    "client.mc1.pose.AgeableListModelMixin",
+    "client.mc1.pose.ItemInHandLayerMixin",
+    "client.mc1.pose.PlayerItemInHandLayerMixin",
+    "client.mc1.pose.PlayerModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

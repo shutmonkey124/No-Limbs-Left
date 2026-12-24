@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "nolimbsleft",
+  "breaks": {
+    "limbbylimb": "*"
+  },
+  "version": "${version}",
+  "name": "NoLimbsLeft",
+  "description": "Unofficial fork of Limb by Limb 0.4.0",
+  "license": "${license}",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "fr.nolimbsleft.platform.fabric.NoLimbsLeftFabric"
+    ],
+    "client": [
+      "fr.nolimbsleft.platform.fabric.NoLimbsLeftFabricClient"
+    ],
+    "modmenu": [
+      "fr.nolimbsleft.platform.fabric.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "${id}.mixins.json",
+    "${id}-${generation}.mixins.json"
+  ],
+  "accessWidener": "${id}.accesswidener",
+  "depends": {
+    "fabricloader": "${loader_compat}",
+    "minecraft": "1.20.1",
+    "java": ">=${java}",
+    "fabric-api": "*"
+  },
+  "credits": [
+    "sh4de0 and contributors (original Limb by Limb)"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "fr.nolimbsleft.mixin",
+  "compatibilityLevel": "JAVA_${java}",
+  "mixins": [
+    "mc26.EntityRidingMixin"
+  ],
+  "client": [
+    "client.mc26.LevelRendererMixin",
+    "client.mc26.camera.CameraMixin",
+    "client.mc26.body.AbstractClientPlayerMixin",
+    "client.mc26.body.EntityRendererInvoker",
+    "client.mc26.body.LevelExtractorMixin",
+    "client.mc26.body.ModelFeatureRendererMixin",
+    "client.mc26.pose.AvatarRendererMixin",
+    "client.mc26.pose.AvatarRenderStateMixin",
+    "client.mc26.pose.FirstPersonHandsMixin",
+    "client.mc26.pose.ItemInHandLayerMixin",
+    "client.mc26.pose.ModelFeatureRendererMixin",
+    "client.mc26.pose.PlayerModelMixin",
+    "client.mc26.dev.CameraMixin",
+    "client.mc26.gore.LivingEntityRendererMixin",
+    "client.mc26.gore.ModelFeatureRendererMixin",
+    "client.mc26.mob.CreeperRendererMixin",
+    "client.mc26.mob.CreeperRenderStateMixin",
+    "client.mc26.mob.CrossedArmsItemLayerMixin",
+    "client.mc26.mob.EntityRendererMixin",
+    "client.mc26.mob.IronGolemRendererMixin",
+    "client.mc26.mob.LivingEntityRenderStateMixin",
+    "client.mc26.mob.ModelFeatureRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

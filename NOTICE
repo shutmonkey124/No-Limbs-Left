@@ -1,0 +1,31 @@
+No Limbs Left — unofficial fork, modified 2026-12-24
+Based on Limb by Limb 0.4.0 by sh4de0 and contributors. Changes include Warden and horror mob support, Forge rendering fixes and a separate mod ID, resource namespace and configuration. Distributed under LGPL-3.0-only.
+
+Limb by Limb
+Copyright (C) 2026 sh4de0 and the Limb by Limb contributors
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU
+Lesser General Public License, version 3 only, as published by the Free Software Foundation. See
+LICENSE for the GNU Lesser General Public License and COPYING for the GNU General Public License it
+builds on.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even
+the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General
+Public License for more details.
+
+Name and logo
+
+The license covers the code and the files in this repository. It does not grant any right to the name
+"Limb by Limb" or to its logo (src/main/resources/assets/limbbylimb/icon.png and the artwork it comes
+from), which identify the official project. A fork or a modified version you distribute must use a
+name, a mod id and an icon of its own, and must not present itself as the official Limb by Limb. You
+may still use the name to say what your work is based on ("a fork of Limb by Limb", "an add-on for
+Limb by Limb").
+
+Official pages
+
+- Source code and issues: https://github.com/sh4de0/limb-by-limb
+- Downloads: https://www.curseforge.com/minecraft/mc-mods/limb-by-limb
+
+Minecraft is a trademark of Mojang Synergies AB. Limb by Limb is not an official Minecraft product and
+is not approved by or associated with Mojang or Microsoft.

@@ -1,0 +1,38 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "fr.nolimbsleft.mixin",
+  "compatibilityLevel": "JAVA_${java}",
+  "mixins": [
+    "CreeperMixin",
+    "EntityMixin",
+    ${jump_attribute ? '' : '"LivingEntityJumpMixin",'}
+    "IronGolemMixin",
+    "LeapAtTargetGoalMixin",
+    "MobMixin",
+    "SpiderMixin",
+    "MinecraftServerMixin",
+    "PlayerMixin",
+    "VillagerTradeMixin",
+    "WitchMixin"
+  ],
+  "client": [
+    ${vertex_ended_by_next ? '"client.BufferBuilderMixin",' : ''}
+    "client.ClientLevelMixin",
+    "client.HiddenBodyMixin",
+    "client.GameRendererMixin",
+    "client.IllagerModelAccessor",
+    "client.IronGolemFlowerLayerMixin",
+    "client.IronGolemModelMixin",
+    "client.LivingEntityInvoker",
+    "client.LivingEntityMixin",
+    "client.MinecraftMixin",
+    "client.ModelPartAccessor",
+    "client.MouseHandlerMixin",
+    "client.VillagerModelMixin",
+    "client.WanderingTraderRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

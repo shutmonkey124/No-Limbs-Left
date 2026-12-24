@@ -1,0 +1,31 @@
+# Forge's metadata: Forge 1.21.1, and NeoForge 1.20.1 (47.1, which still uses it: that jar also loads on Forge 1.20.1).
+modLoader="javafml"
+loaderVersion="${loader_compat}"
+license="${license}"
+
+[[mods]]
+modId="${id}"
+version="${version}"
+displayName="${name}"
+credits="Based on Limb by Limb by sh4de0 and contributors. Unofficial fork."
+${fork_icon}
+description='''
+No Limbs Left adds dismemberment to the Warden and selected horror mobs. An unofficial fork of Limb by Limb 0.4.0.
+'''
+# The mod works on a server that doesn't have it (networking is optional).
+displayTest="IGNORE_ALL_VERSION"
+
+# NeoForge 47.1 presents itself as "forge": one dependency for both loaders on 1.20.1.
+[[dependencies.${id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${loader_compat}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${mc_compat}"
+    ordering="NONE"
+    side="BOTH"

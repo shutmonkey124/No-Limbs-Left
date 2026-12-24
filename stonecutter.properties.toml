@@ -1,0 +1,73 @@
+# Properties of each node (see https://stonecutter.kikugie.dev/wiki/config/properties).
+mod.id = "nolimbsleft"
+mod.name = "No Limbs Left"
+mod.group = "fr.nolimbsleft"
+mod.version = "0.4.0"
+mod.license = "LGPL-3.0-only"
+mod.homepage = "https://www.curseforge.com/minecraft/mc-mods/limb-by-limb"
+mod.sources = "https://github.com/sh4de0/limb-by-limb"
+mod.issues = "https://github.com/sh4de0/limb-by-limb/issues"
+
+deps.fabric_loader = "0.16.14"
+# Forge has no MixinExtras of its own: embedded in the jar (jar-in-jar) on the Forge nodes.
+deps.mixinextras = "0.5.5"
+loomx.loom_version = "1.19.7"
+
+["1.21.1"]
+mod.java = "21"
+deps.parchment_mc = "1.21.1"
+deps.parchment = "2024.11.17"
+
+["26.3"]
+# Unobfuscated since 26.1: no mappings, no Parchment.
+mod.java = "25"
+
+["1.20.1"]
+mod.java = "17"
+deps.parchment_mc = "1.20.1"
+deps.parchment = "2023.09.03"
+
+[neoforge."1.21.1"]
+deps.neoforge = "21.1.250"
+mod.mc_compat = "[1.21.1]"
+mod.loader_compat = "[21.1,)"
+
+[neoforge."1.20.1"]
+mod.name = "No Limbs Left"
+mod.version = "0.4.0"
+# NeoForge 47.1 = Forge 47.1 renamed: the jar also loads on Forge 1.20.1.
+deps.neoforge = "1.20.1-47.1.106"
+mod.mc_compat = "[1.20.1,1.20.2)"
+mod.loader_compat = "[47,)"
+
+[neoforge."26.3"]
+deps.neoforge = "26.3.0.118"
+mod.mc_compat = "[26.3]"
+mod.loader_compat = "[26.3,)"
+
+[forge."1.21.1"]
+# Forge for 1.21.1, recommended build (52.1.x).
+deps.forge = "1.21.1-52.1.20"
+mod.mc_compat = "[1.21.1]"
+mod.loader_compat = "[52,)"
+
+[fabric."1.21.1"]
+deps.fabric_api = "0.116.18+1.21.1"
+deps.modmenu = "11.0.3"
+mod.mc_compat = ">=1.21 <1.21.2"
+# The oldest Fabric Loader the jar accepts, tested: 0.16 brings the MixinExtras that has @WrapMethod.
+mod.loader_compat = ">=0.16.10"
+
+[fabric."1.20.1"]
+deps.fabric_api = "0.92.12+1.20.1"
+deps.modmenu = "7.2.2"
+mod.mc_compat = "~1.20.1"
+mod.loader_compat = ">=0.16.10"
+
+[fabric."26.3"]
+deps.fabric_loader = "0.20.1"
+deps.fabric_api = "0.167.0+26.3"
+deps.modmenu = "21.0.3"
+mod.mc_compat = "~26.3"
+# As old as Fabric API for 26.3 accepts, tested.
+mod.loader_compat = ">=0.19.3"

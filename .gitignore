@@ -1,0 +1,55 @@
+### Gradle ###
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/**/build/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/**/out/
+
+.run/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.eclipse/
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/**/bin/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Minecraft Modding ###
+run/*
+!run/options.txt
+!**/src/**/run/
+**/src/generated/**/.cache/
+repo/
+!**/src/**/repo/
+run-client2/
+
+### Multi-loader dev folders ###
+run-*/
+run-server/
+
+### Eclipse launch files written by ForgeGradle ###
+versions/*/*.launch
+
+### Agent instructions of each contributor (the shared ones are in AGENTS.md) ###
+CLAUDE.md
+.claude/
+
+/libs/

@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "fr.nolimbsleft.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["KnockerTickMixin", "HollowHoldMixin"],
+  "client": ["client.mc1.mob.GeoRenderMixin"]
+}
