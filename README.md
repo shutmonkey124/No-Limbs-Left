@@ -12,4 +12,4 @@ Original mod author: sh4de0\
 Source:\
 This mod is a fork of Limb by Limb and is distributed under the GNU LGPL v3 license.
 
-Source code: [Your public GitHub repository link]
+Source code: [No Limbs Left – GitHub](https://github.com/shutmonkey124/No-Limbs-Left)
