@@ -2,14 +2,40 @@
 
 No Limbs Left is an unofficial fork of Limb by Limb, originally developed by sh4de0.
 
-No Limbs Left expands the original dismemberment system by adding support for a variety of modded creatures, including horror enemies, the Warden, and monsters from the Born in Chaos mod.
+No Limbs Left expands the original dismemberment system by adding support for a wider variety of vanilla and modded creatures.
 
-Credits:\
-Original mod: Limb by Limb\
-Original mod author: sh4de0\
-[https://www.curseforge.com/minecraft/mc-mods/limb-by-limb](https://www.curseforge.com/minecraft/mc-mods/limb-by-limb)
+## Additional Supported Entities
 
-Source:\
-This mod is a fork of Limb by Limb and is distributed under the GNU LGPL v3 license.
+### Vanilla Minecraft
+- Warden
 
-Source code: [No Limbs Left – GitHub](https://github.com/shutmonkey124/No-Limbs-Left)
+### Horror Mods
+- The Knocker
+- The Man From The Fog
+- Hollow Steve
+
+### Born in Chaos
+- Nightmare Stalker
+- Zombie Bruiser
+- Skeleton Thrasher
+- Seared Spirit
+- Zombie Clown
+
+## Compatibility
+
+- Minecraft 1.20.1
+- Forge
+- Java 17
+
+## Credits
+
+- Original mod: [Limb by Limb](https://www.curseforge.com/minecraft/mc-mods/limb-by-limb)
+- Original author: sh4de0
+
+## License
+
+This mod is an unofficial fork of Limb by Limb and is distributed under the GNU LGPL v3 license.
+
+## Source Code
+
+[No Limbs Left – GitHub](https://github.com/shutmonkey124/No-Limbs-Left)
